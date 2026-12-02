@@ -3,8 +3,8 @@
 <a href="#english"><img src="assets/repository/en.svg" alt="English" width="160"></a>
 <a href="#русский"><img src="assets/repository/ru.svg" alt="Русский" width="160"></a>
 
-![Active](assets/repository/status-active-en.svg)
-![Stable](assets/repository/stable.svg)
+<img src="assets/repository/status-active-en.svg" alt="Active" width="160">
+<img src="assets/repository/stable.svg" alt="Stable" width="160">
 
 **Version:** `v1.0.1`
 
@@ -87,8 +87,8 @@ Open http://127.0.0.1:8782/ in your browser.
 <a href="#english"><img src="assets/repository/en.svg" alt="English" width="160"></a>
 <a href="#русский"><img src="assets/repository/ru.svg" alt="Русский" width="160"></a>
 
-![Активный](assets/repository/status-active-ru.svg)
-![Stable](assets/repository/stable.svg)
+<img src="assets/repository/status-active-ru.svg" alt="Активный" width="160">
+<img src="assets/repository/stable-ru.svg" alt="Стабильный" width="160">
 
 **Версия:** `v1.0.1`
 
