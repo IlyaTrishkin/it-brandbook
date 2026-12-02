@@ -1,0 +1,11 @@
+project-name/
+├── README.md
+├── LICENSE                 # after selection
+├── SECURITY.md
+├── CONTRIBUTING.md
+├── .gitignore
+├── assets/                 # branding
+├── src/                    # if applicable
+├── tests/                  # if applicable
+├── docs/                   # if applicable
+└── .github/                # workflows and templates when needed

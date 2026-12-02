@@ -1,0 +1,632 @@
+[
+  {
+    "id": "linux-audit-engine",
+    "name": "Linux Audit Engine",
+    "abbreviation": "LAE",
+    "category": "security",
+    "repository": "IlyaTrishkin/linux-audit-engine",
+    "brand": {
+      "icon": "shield-check",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Linux",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "network-scanner",
+    "name": "Network Scanner",
+    "abbreviation": "NS",
+    "category": "security",
+    "repository": "IlyaTrishkin/network-scanner",
+    "brand": {
+      "icon": "network",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Network",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "log-monitor",
+    "name": "Log Monitor",
+    "abbreviation": "LM",
+    "category": "security",
+    "repository": "IlyaTrishkin/log-monitor",
+    "brand": {
+      "icon": "file-search",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Log",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "security-dashboard",
+    "name": "Security Dashboard",
+    "abbreviation": "SD",
+    "category": "security",
+    "repository": "IlyaTrishkin/security-dashboard",
+    "brand": {
+      "icon": "layout-dashboard",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Security",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-setup",
+    "name": "Astra Setup",
+    "abbreviation": "AS",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-setup",
+    "brand": {
+      "icon": "settings-2",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-logger",
+    "name": "Astra Logger",
+    "abbreviation": "AL",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-logger",
+    "brand": {
+      "icon": "scroll-text",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-hardening",
+    "name": "Astra Hardening",
+    "abbreviation": "AH",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-hardening",
+    "brand": {
+      "icon": "shield",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "ansible-astra-hardening",
+    "name": "Ansible Astra Hardening",
+    "abbreviation": "AAH",
+    "category": "astra",
+    "repository": "IlyaTrishkin/ansible-astra-hardening",
+    "brand": {
+      "icon": "workflow",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Ansible",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-backup",
+    "name": "Astra Backup",
+    "abbreviation": "AB",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-backup",
+    "brand": {
+      "icon": "archive",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-user-manager",
+    "name": "Astra User Manager",
+    "abbreviation": "AUM",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-user-manager",
+    "brand": {
+      "icon": "users",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-monitor",
+    "name": "Astra Monitor",
+    "abbreviation": "AM",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-monitor",
+    "brand": {
+      "icon": "activity",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-docker",
+    "name": "Astra Docker",
+    "abbreviation": "AD",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-docker",
+    "brand": {
+      "icon": "container",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "astra-kubernetes",
+    "name": "Astra Kubernetes",
+    "abbreviation": "AK",
+    "category": "astra",
+    "repository": "IlyaTrishkin/astra-kubernetes",
+    "brand": {
+      "icon": "boxes",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Astra",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "sandbox-cyberdetective",
+    "name": "CyberDetective",
+    "abbreviation": "CD",
+    "category": "sandbox",
+    "repository": "IlyaTrishkin/sandbox-cyberdetective",
+    "brand": {
+      "icon": "fingerprint",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "CyberDetective",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "sandbox-phishing-simulator",
+    "name": "Phishing Simulator",
+    "abbreviation": "PS",
+    "category": "sandbox",
+    "repository": "IlyaTrishkin/sandbox-phishing-simulator",
+    "brand": {
+      "icon": "mail-warning",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Phishing",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "sandbox-password-analyzer",
+    "name": "Password Analyzer",
+    "abbreviation": "PA",
+    "category": "sandbox",
+    "repository": "IlyaTrishkin/sandbox-password-analyzer",
+    "brand": {
+      "icon": "key-round",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Password",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "ai-security-trainer",
+    "name": "AI Security Trainer",
+    "abbreviation": "AST",
+    "category": "sandbox",
+    "repository": "IlyaTrishkin/ai-security-trainer",
+    "brand": {
+      "icon": "brain-circuit",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "AI",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "docker-compose-stack",
+    "name": "Docker Compose Stack",
+    "abbreviation": "DCS",
+    "category": "engineering",
+    "repository": "IlyaTrishkin/docker-compose-stack",
+    "brand": {
+      "icon": "layers",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Docker",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "diplommobile",
+    "name": "Diplom Mobile",
+    "abbreviation": "DM",
+    "category": "engineering",
+    "repository": "IlyaTrishkin/diplomMOBILE",
+    "brand": {
+      "icon": "smartphone",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Diplom",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": true,
+      "maturity": "unassessed"
+    }
+  },
+  {
+    "id": "github-professional-environment",
+    "name": "Professional Environment",
+    "abbreviation": "PE",
+    "category": "engineering",
+    "repository": null,
+    "brand": {
+      "icon": "terminal",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Professional",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": false,
+      "maturity": "concept"
+    }
+  },
+  {
+    "id": "professional-design-system",
+    "name": "Professional Design System",
+    "abbreviation": "PDS",
+    "category": "engineering",
+    "repository": null,
+    "brand": {
+      "icon": "palette",
+      "iconLibrary": "lucide",
+      "endorsement": "by IT.",
+      "material": "flat",
+      "highlight": "Professional",
+      "variants": [
+        "full",
+        "compact",
+        "micro"
+      ]
+    },
+    "localization": {
+      "default": "en",
+      "supported": [
+        "en",
+        "ru"
+      ]
+    },
+    "lifecycle": {
+      "repositoryExists": false,
+      "maturity": "concept"
+    }
+  }
+]

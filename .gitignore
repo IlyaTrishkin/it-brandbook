@@ -1,0 +1,40 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Temporary files and logs
+*.tmp
+*.bak
+*.log
+*.temp
+
+# Original third-party reference images
+/github/contacts/platform-email.png
+/github/contacts/platform-max.jpg
+/github/contacts/platform-tenchat.png
+/github/contacts/platform-yandex.png
